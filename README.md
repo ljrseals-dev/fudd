@@ -1,4 +1,4 @@
-# Kraftwerk-NASM
+# Fudd / Kraftwerk-NASM
 
 **Pure x86-64 NASM re-implementation of Kraftwerk’s core anti-obfuscation pipeline**  
 for the Zero-App OS 113 KB kernel constraint (≤ 15 KB growth).
