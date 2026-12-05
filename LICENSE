@@ -1,6 +1,7 @@
 MIT License
 
-Copyright (c) 2026 Lewis James Seals Jr.
+Copyright (c) 2024-2026 Peter Garba (pgarba/kraftwerk)
+Copyright (c) 2026 Zero-App OS NASM port contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +20,9 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+This repository is a pure x86-64 NASM re-implementation of the *core*
+anti-obfuscation pipeline of Kraftwerk (https://github.com/pgarba/kraftwerk)
+under the size and runtime constraints of Zero-App OS.  The original Kraftwerk
+MIT copyright notice is retained in every source file as required.
